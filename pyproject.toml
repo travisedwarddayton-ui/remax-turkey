@@ -1,0 +1,18 @@
+[project]
+name = "remax-turkey"
+version = "0.1.0"
+description = "RE/MAX Türkiye raw-zone crawler (OpenClaw-style agent) — bronze data inventory PoC"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx[http2]>=0.27",
+    "selectolax>=0.3",
+    "tenacity>=8.2",
+    "playwright>=1.44",   # discovery fallback for JS-gated portals
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

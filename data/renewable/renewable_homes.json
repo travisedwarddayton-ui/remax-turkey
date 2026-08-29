@@ -1,0 +1,1230 @@
+[
+  {
+    "code": "P78542352",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Evde aktif olarak çalışan güneş enerjisi ve rüzgar enerjisi sistemi bulunmaktadır."
+    ],
+    "reasoning": "The description explicitly states that active solar and wind energy systems are installed in the home, providing a renewable energy source. | gate: committed"
+  },
+  {
+    "code": "P77383183",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "15 kW gücünde yenilenebilir güneş enerjisi sistemi. Sürdürülebilir ve ekonomik yaşam imkânı."
+    ],
+    "reasoning": "The description clearly states that there is a 15 kW renewable solar energy system installed on the roof, which serves the villa. | gate: committed"
+  },
+  {
+    "code": "P21128236",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş Enerjisi ısı sistemi bulunuyor"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş Enerjisi ısı sistemi bulunuyor' which translates to 'Solar energy heating system is present'. The image shows flat dark glass panels in a tilted array, indicating a PV system. | gate: committed"
+  },
+  {
+    "code": "P88287742",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ısıtmalı"
+    ],
+    "reasoning": "The listing explicitly states that the apartment is heated by geothermal energy, which qualifies as a home using renewable energy. | gate: committed"
+  },
+  {
+    "code": "P10200330",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "kurulumu tamamlanmış güneş paneli sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'kurulumu tamamlanmış güneş paneli sistemi' which translates to 'installed solar panel system'. The image shows flat dark glass panels in a tilted array, which are characteristic of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P62754611",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Çatıda yer alan 17 kW güneş enerji sistemi ile enerji verimliliği sağlanırken, fazla enerji transferi/mahsuplaşma avantajıyla faturalar optimize edilmektedir."
+    ],
+    "reasoning": "The description clearly mentions a 17 kW solar energy system installed on the roof, which provides energy efficiency and optimizes bills. | gate: committed"
+  },
+  {
+    "code": "P75877848",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerji sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerji sistemi' which translates to 'Solar energy system'. The image shows flat dark glass panels in a tilted array, indicating the presence of a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P43405875",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Yerden Isıtma Jeotermal"
+    ],
+    "reasoning": "The listing explicitly mentions 'Yerden Isıtma Jeotermal', indicating that the home is heated by geothermal energy, which is considered a renewable source. | gate: committed"
+  },
+  {
+    "code": "P65711474",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Yenilenmiş güneş enerji sistemi ☀️"
+    ],
+    "reasoning": "The description explicitly mentions 'Yenilenmiş güneş enerji sistemi' which translates to 'Renewed solar energy system,' and the image shows flat dark glass panels in a tilted array on the roof, confirming the presence of a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P53720016",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş Enerjili Sıcak Su Sistemi: Çevre dostu ve ekonomik bir çözümle sürekli sıcak su imkânı sunar."
+    ],
+    "reasoning": "The description explicitly mentions a 'Güneş Enerjili Sıcak Su Sistemi' which translates to a solar water heating system. The image also shows a sloped collector and a horizontal cylindrical water tank, confirming the presence of a solar water heating system. | gate: committed"
+  },
+  {
+    "code": "P81711762",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjili sıcak su sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'güneş enerjili sıcak su sistemi' which translates to 'solar water heating system'. The image also shows a sloped collector, confirming the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P72818183",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemi komple yenilenmiş"
+    ],
+    "reasoning": "The description clearly states that the solar energy system has been completely renewed, indicating that it is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P01420546",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Evde aktif olarak çalışan güneş enerjisi ve rüzgar enerjisi sistemi bulunmaktadır."
+    ],
+    "reasoning": "The listing clearly states that active solar and wind energy systems are installed in the home. | gate: committed"
+  },
+  {
+    "code": "P30658703",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjisi sistemi mevcuttur"
+    ],
+    "reasoning": "The description explicitly states that a solar energy system is present, and the image shows flat dark glass panels in a tilted array on the roof. | gate: committed"
+  },
+  {
+    "code": "P64762003",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerji sistemi kurulu"
+    ],
+    "reasoning": "The listing explicitly states that a solar energy system is installed, and the image shows PV panels on the roof. | gate: committed"
+  },
+  {
+    "code": "P52684217",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "5 PANELLİ GÜNEŞ ENERJİ SİSTEMİ YER ALMAKTADIR, ISI POMPASI MEVCUTTUR"
+    ],
+    "reasoning": "The description clearly states that a 5-panel solar energy system is installed, and the image shows flat dark glass panels in a tilted array, which are characteristic of solar panels. | gate: committed"
+  },
+  {
+    "code": "P54163074",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ısıtma sistemiyle her mevsim sıcak bir yaşam sunar"
+    ],
+    "reasoning": "The listing explicitly mentions 'Jeotermal ısıtma sistemi' which translates to 'geothermal heating system'. This indicates that the property itself uses geothermal energy, which is a form of renewable energy. | gate: committed"
+  },
+  {
+    "code": "P81558721",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "ÇATIDA GÜNEŞ ENERJİ PANELLERİ, (15KW)"
+    ],
+    "reasoning": "The listing explicitly mentions 'ÇATIDA GÜNEŞ ENERJİ PANELLERİ' (solar panels on the roof) and specifies '15KW', indicating an installed and operational system. | gate: committed"
+  },
+  {
+    "code": "P60773865",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Çatıda kurulu 5kW fotovoltaik güneş paneli sistemi ile Kuzey Kıbrıs’ın güneşini bedava enerjiye dönüştürün, düşük faturaların tadını çıkarın"
+    ],
+    "reasoning": "The listing explicitly mentions a 5kW photovoltaic system installed on the roof, which generates electricity for the home. | gate: committed"
+  },
+  {
+    "code": "P74077275",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "🔥 Yerden ısıtma sistemi",
+      "☀️ Güneş enerjisi ile sıcak su"
+    ],
+    "reasoning": "The description explicitly mentions a solar water-heating system ('güneş enerjisi ile sıcak su') and the image shows the relevant equipment. | gate: committed"
+  },
+  {
+    "code": "P04343786",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Daire jeotermal ısıtma sistemine sahiptir; bu sayede kış aylarında ekonomik, dengeli ve konforlu bir ısınma sağlanır"
+    ],
+    "reasoning": "The listing explicitly states that the apartment is equipped with a geothermal heating system, which is a renewable form of energy. | gate: committed"
+  },
+  {
+    "code": "P54088435",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Çatıda kurulu 5kW fotovoltaik güneş paneli sistemi ile Kuzey Kıbrıs’ın güneşini bedava enerjiye dönüştürün, düşük faturaların tadını çıkarın."
+    ],
+    "reasoning": "The listing explicitly mentions a 5kW photovoltaic system installed on the roof, which generates electricity for the home. | gate: committed"
+  },
+  {
+    "code": "P53054855",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal yerden ısıtma sistemi sayesinde hem doğa dostu hem de ekonomik bir yaşam alanı sizi bekliyor"
+    ],
+    "reasoning": "The listing explicitly mentions a geothermal heating system, which is a renewable energy source. | gate: committed"
+  },
+  {
+    "code": "P10665706",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ PANELİ MEVCUTTUR",
+      "GÜNEŞ ENERJİSİ MEVCUTTUR"
+    ],
+    "reasoning": "The listing explicitly states that solar panels are present, indicating an installed and operational system. | gate: committed"
+  },
+  {
+    "code": "P71104118",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjili su ısıtma sistemi"
+    ],
+    "reasoning": "The description explicitly mentions a 'solar-powered water heating system' which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P08502342",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ısıtma sistemi sayesinde, kış aylarında bile sıcacık bir yuvaya sahip olacaksınız."
+    ],
+    "reasoning": "The listing explicitly mentions the use of geothermal heating, which qualifies as renewable energy. | gate: committed"
+  },
+  {
+    "code": "P00663813",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "ısınma sistemi jeotermal olup kalorifer tesisatı döşelidir"
+    ],
+    "reasoning": "The description explicitly states that the heating system is geothermal and includes a radiator installation, indicating an installed and operating system. | gate: committed"
+  },
+  {
+    "code": "P62161227",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerji sistemi mevcut"
+    ],
+    "reasoning": "The description explicitly states that a solar energy system is present, and the image shows flat dark glass panels in a tilted array, which are characteristic of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P48301666",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ısıtma"
+    ],
+    "reasoning": "The listing mentions 'Jeotermal ısıtma' (geothermal heating) and the image shows a sports complex, indicating the property is located in an area with geothermal heating facilities. | gate: committed"
+  },
+  {
+    "code": "P11704471",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Proje alanından çıkan jeotermal kaynak sayesinde, ısınma ihtiyacına yönelik merkezi altyapı hazırlanmıştır."
+    ],
+    "reasoning": "The project utilizes geothermal energy for heating, which is a renewable source of energy. | gate: committed"
+  },
+  {
+    "code": "P53231623",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjili su ısıtma sistemi"
+    ],
+    "reasoning": "The text clearly states 'Güneş enerjili su ısıtma sistemi' which translates to 'Solar water heating system'. This indicates an installed and operational system providing hot water for the home. | gate: committed"
+  },
+  {
+    "code": "P70445353",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal enerji ile çevre dostu ısınma altyapısı"
+    ],
+    "reasoning": "The listing explicitly mentions 'Jeotermal enerji ile çevre dostu ısınma altyapısı', indicating that the project uses geothermal energy for heating, which is a renewable form of energy. | gate: committed"
+  },
+  {
+    "code": "P52722621",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ile ısıtma sistemi"
+    ],
+    "reasoning": "The listing explicitly mentions 'Jeotermal ile ısıtma sistemi', indicating the home is heated by geothermal energy, which is considered a renewable source. | gate: committed"
+  },
+  {
+    "code": "P36526580",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ısıtma"
+    ],
+    "reasoning": "The listing explicitly mentions 'Jeotermal ısıtma' which indicates the home is heated by geothermal energy, making it a renewable energy source. | gate: committed"
+  },
+  {
+    "code": "P71828347",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal enerji ile çevre dostu ısınma altyapısı"
+    ],
+    "reasoning": "The listing explicitly mentions 'Jeotermal enerji ile çevre dostu ısınma altyapısı', indicating that the project uses geothermal energy for heating, which is considered a renewable form of energy. | gate: committed"
+  },
+  {
+    "code": "P07807460",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerji sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerji sistemi' and the image shows flat dark glass panels in a tilted array, indicating the presence of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P53360137",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description mentions 'güneş enerjisi sistemi' and the image shows flat dark glass panels in a tilted array, indicating an installed photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P25105332",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "ÇALIŞIR DURUMDA YÜKSEK VERİMLİ GÜNEŞ PANELİ SİSTEMİ BULUNMAKTADIR."
+    ],
+    "reasoning": "The text clearly states that there is a high-yield solar panel system in operation, which directly indicates the presence of an installed and working renewable energy system serving the home. | gate: committed"
+  },
+  {
+    "code": "P44800413",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "HER VİLLANIN KENDİNE AİT 10 KW GÜNEŞ PANELİ BULUNMAKTADIR"
+    ],
+    "reasoning": "The description explicitly states that each villa has its own 10 kW solar panel, which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P04235477",
+    "class": "geothermal",
+    "class_label": "Geothermal heating",
+    "confidence": 1.0,
+    "energy_class": null,
+    "text_evidence": [
+      "Jeotermal ısınma sistemi ile ekonomik ve konforlu kullanım"
+    ],
+    "reasoning": "The listing explicitly mentions 'Jeotermal ısınma sistemi' which translates to geothermal heating system, indicating that the home uses geothermal energy for heating. | gate: committed"
+  },
+  {
+    "code": "P72526184",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.95,
+    "energy_class": null,
+    "text_evidence": [
+      "hem yazlık hem de ısı pompası ve güneş enerjili ısıtma düzeni ile"
+    ],
+    "reasoning": "The listing mentions 'solar energy heating system' and shows images of a solar water heater. | gate: committed"
+  },
+  {
+    "code": "P08128153",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.95,
+    "energy_class": null,
+    "text_evidence": [
+      "ELEKTRİK ENERJİSİ GÜNEŞ PANELLERİ İLE SAĞLANMAKTADIR, DİLENİRSE YAKININDAKİ ELEKTRİK DİREKLERİNDEN BAĞLANTI ÇEKİLEBİLİR."
+    ],
+    "reasoning": "The listing clearly states that electricity is generated by solar panels, which are visible in the first image as flat dark glass panels in a tilted array. | gate: committed"
+  },
+  {
+    "code": "P68607430",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemi"
+    ],
+    "reasoning": "The listing mentions 'Güneş enerjisi sistemi' which translates to 'solar energy system'. The image shows a sloped collector and a horizontal cylindrical water tank, confirming the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P45644478",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Yeni nesil güneş enerji sistemi"
+    ],
+    "reasoning": "The listing explicitly mentions a 'new generation solar energy system' and shows flat dark glass panels in a tilted array on the roof, indicating the presence of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P05151017",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "15 kW gücünde yenilenebilir güneş enerjisi sistemi. Sürdürülebilir ve ekonomik yaşam imkânı."
+    ],
+    "reasoning": "The description clearly states that there is a 15 kW renewable solar energy system installed, which directly serves the villa. | gate: committed"
+  },
+  {
+    "code": "P03200578",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Yeni nesil güneş enerji sistemi"
+    ],
+    "reasoning": "The listing explicitly mentions a 'new generation solar energy system' which indicates the presence of photovoltaic panels. The image shows flat dark glass panels in a tilted array, confirming the installation of a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P12474685",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerji sistemi (elektrik ihtiyacının tamamı karşılanır, fazla enerji satılabilir)"
+    ],
+    "reasoning": "The description clearly states that the solar energy system covers all electrical needs, indicating it is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P43827100",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GES (Güneş Enerjisi Sistemi) mevcut"
+    ],
+    "reasoning": "The description explicitly mentions 'GES (Güneş Enerjisi Sistemi) mevcut', indicating the presence of a solar energy system. The image shows flat dark glass panels in a tilted array, which are characteristic of solar photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P58286483",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Ev 2018 yılında yapılmıştır.",
+      "Evin Ekektriği Güneş enerjisi işle sağlanmaktadır."
+    ],
+    "reasoning": "The text explicitly states that the home uses solar energy, and there is no indication that it is a renewable ready or generic eco option. | gate: committed"
+  },
+  {
+    "code": "P11354531",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjisi panelleri"
+    ],
+    "reasoning": "The description mentions 'güneş enerjisi panelleri' which translates to 'solar panels'. The image shows flat dark glass panels in a tilted array on the roof, indicating a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P14526558",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "çatı güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description explicitly mentions a 'çatı güneş enerjisi sistemi' (roof solar energy system) which is clearly installed and operational. | gate: committed"
+  },
+  {
+    "code": "P85477807",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİ İLE SU ISITMA, BAHÇEDE DEPOLAMA ALANLARI VE DUŞ ODASI MEVCUTTUR."
+    ],
+    "reasoning": "The description explicitly mentions a solar water-heating system ('GÜNEŞ ENERJİ İLE SU ISITMA') which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P24705255",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "solar paneller ile ortak alan enerjisi"
+    ],
+    "reasoning": "The description clearly mentions 'solar panellers' for shared energy, indicating the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P38157681",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerji sistemi"
+    ],
+    "reasoning": "The description mentions 'Güneş enerji sistemi' which translates to 'solar energy system'. The image shows flat dark glass panels in a tilted array, indicating a solar panel installation. | gate: committed"
+  },
+  {
+    "code": "P41626483",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemi"
+    ],
+    "reasoning": "The listing explicitly mentions 'Güneş enerjisi sistemi' which translates to 'Solar energy system'. The PV panels are clearly visible in the roof image. | gate: committed"
+  },
+  {
+    "code": "P72780576",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerji paneli ve sıcak su deposu"
+    ],
+    "reasoning": "The description mentions 'Güneş enerji paneli ve sıcak su deposu', which indicates the presence of a solar water-heating system. The image also shows a sloped collector, confirming the installation of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P27864710",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Her iki villada da güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description explicitly states that both villas have a solar energy system, and the image shows flat dark glass panels in a tilted array, indicating the presence of PV panels. | gate: committed"
+  },
+  {
+    "code": "P12465542",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Solar enerji sistemi (elektrik üretimi)"
+    ],
+    "reasoning": "The description explicitly mentions 'Solar enerji sistemi (elektrik üretimi)' which indicates an installed system that generates electricity for the villa. | gate: committed"
+  },
+  {
+    "code": "P55441664",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "solar paneller ile ortak alan enerjisi"
+    ],
+    "reasoning": "The description mentions 'solar panellers' for shared energy, and image 3 shows a sloped collector and a horizontal cylindrical water tank, which are indicative of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P26284645",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Generator & solar panel system"
+    ],
+    "reasoning": "The description mentions 'Generator & solar panel system' and the image shows PV panels on the roof. | gate: committed"
+  },
+  {
+    "code": "P17882517",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "hem doğalgaz hem de güneş enerjisi sistemi ile ekonomik ve sürdürülebilir"
+    ],
+    "reasoning": "The listing clearly states that the property has a solar energy system, which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P60535181",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ PANELLİ SICAK SU SİSTEMİ"
+    ],
+    "reasoning": "The listing explicitly mentions a 'solar water heating system' which is a renewable energy system that does not generate electricity. | gate: committed"
+  },
+  {
+    "code": "P16737473",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Kombi, klima ve güneş enerjili su ısıtma sistemi"
+    ],
+    "reasoning": "The listing mentions 'Kombi, klima ve güneş enerjili su ısıtma sistemi', indicating the presence of a solar water heating system which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P10367608",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "5 kW güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description clearly states that there is a 5 kW solar energy system installed on the property. | gate: committed"
+  },
+  {
+    "code": "P54568643",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerjisi sistemi' which translates to 'solar energy system'. The image shows flat dark glass panels in a tilted array, confirming the presence of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P68068576",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerji sistemi ile kendi Enerjisini Üreten"
+    ],
+    "reasoning": "The description clearly states that the villa has a solar energy system that generates its own energy, which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P27580067",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "25 kW güneş enerji sistemi"
+    ],
+    "reasoning": "The description clearly states that there is a 25 kW solar energy system installed, which is currently in use. | gate: committed"
+  },
+  {
+    "code": "P62303754",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİSİ"
+    ],
+    "reasoning": "The description mentions 'GÜNEŞ ENERJİSİ' and the image shows flat dark glass panels in a tilted array, indicating an installed photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P04886200",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description clearly mentions a 'güneş enerjisi sistemi' which translates to a solar energy system. The image shows flat dark glass panels in a tilted array, indicating photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P03311035",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "17 KW GÜNEŞ ENERJİ SİSTEMİ",
+      "ISI POMPALARI HARİÇ TÜM İHTYAÇLARI KARŞILIYOR"
+    ],
+    "reasoning": "The listing clearly states that there is a 17 kW solar energy system installed, which serves the home. | gate: committed"
+  },
+  {
+    "code": "P24821400",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "DOĞALGAZ İLE ISITILMAKTADIR. GÜNEŞ ENERJİSİ MEVCUTTUR."
+    ],
+    "reasoning": "The listing explicitly mentions 'güneş enerjisi' and shows flat dark glass panels in a tilted array on the roof, indicating the presence of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P58615375",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjili su ısıtma sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerjili su ısıtma sistemi' which translates to 'Solar water heating system'. The image shows a stone wall with wooden wheels, indicating a rural setting, but there is also a visible solar thermal system in the second image. | gate: committed"
+  },
+  {
+    "code": "P22775400",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş Enerjisi Sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş Enerjisi Sistemi' which translates to 'Solar Energy System'. The image shows flat dark glass panels in a tilted array, indicating a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P75278330",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "160L kazanlı çatı güneş paneli ile su ısıtma"
+    ],
+    "reasoning": "The description mentions '160L kazanlı çatı güneş paneli ile su ısıtma', which translates to '160L solar water heater on the roof'. The image shows a sloped collector and a cylindrical water tank, confirming the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P38481223",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi ve Termosifon vardır"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerjisi ve Termosifon vardır', indicating the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P55648411",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Çatı üzerinde 20 kW solar (güneş enerji) sistemi"
+    ],
+    "reasoning": "The description explicitly mentions a 20 kW solar system on the roof, indicating an installed and operational renewable energy system. | gate: committed"
+  },
+  {
+    "code": "P40368746",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjili sıcak su sistemi de yer almaktadır"
+    ],
+    "reasoning": "The listing explicitly states that there is a solar water heating system installed in the property, which is currently in use. | gate: committed"
+  },
+  {
+    "code": "P82014276",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Evde güneş enerji paneli mevcut"
+    ],
+    "reasoning": "The description explicitly states that there are solar panels in the house, and the image shows flat dark glass panels in a tilted array on the roof. | gate: committed"
+  },
+  {
+    "code": "P73662328",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Evin kendine ait su deposu, güneş enerji sistemi ve otoparkı mevcuttur"
+    ],
+    "reasoning": "The description explicitly mentions 'güneş enerji sistemi' (solar energy system) and 'su deposu' (water tank), indicating the presence of a solar thermal system. The image also shows a sloped collector, confirming its installation. | gate: committed"
+  },
+  {
+    "code": "P13736364",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Enerji tasarrufu sağlayan güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Enerji tasarrufu sağlayan güneş enerjisi sistemi', which translates to 'Energy-saving solar energy system'. The image shows flat dark glass panels in a tilted array on the roof, confirming the presence of a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P08825531",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Enerji Verimliliği: Güneş enerjisi sistemi mevcuttur."
+    ],
+    "reasoning": "The description explicitly states that a solar energy system is present, and the image shows flat dark glass panels in a tilted array, which are characteristic of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P72356317",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjili boiller sistemi"
+    ],
+    "reasoning": "The description explicitly mentions a 'güneş enerjili boiller sistemi' which translates to a solar water-heating system. The system is clearly visible in the third image, confirming its installation and operation. | gate: committed"
+  },
+  {
+    "code": "P27110541",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Villamızın kendine ait güneş enerjisi ve su deposuda mevcuttur"
+    ],
+    "reasoning": "The description explicitly states that the villa has its own solar energy system and a water tank, indicating the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P68686065",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "solar enerji ile elektrik üretimi"
+    ],
+    "reasoning": "The description explicitly mentions 'solar enerji ile elektrik üretimi' which translates to 'electricity generated by solar energy'. The image also shows flat dark glass panels in a tilted array on the roof, indicating the presence of a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P71187052",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description mentions 'Güneş enerjisi sistemi' which translates to 'solar energy system'. The image shows flat dark glass panels in a tilted array on the roof, indicating a solar panel installation. | gate: committed"
+  },
+  {
+    "code": "P36832006",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "4 petekli güneş enerjisi sistemi ☀️"
+    ],
+    "reasoning": "The description explicitly mentions a '4 petekli güneş enerjisi sistemi' which translates to a 4-petal solar energy system, indicating the presence of a solar thermal system. The system is described as installed and operational. | gate: committed"
+  },
+  {
+    "code": "P70234782",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "15 KWA güneş enerji paneli",
+      "7.2 KWA güneş enerjisi ile çalışan sondaj",
+      "12 adet led dış çevre aydınlatması"
+    ],
+    "reasoning": "The listing mentions multiple solar energy systems, including 15 KWA and 7.2 KWA solar panels, which are clearly visible in the images. These systems are installed and operational, providing renewable energy to the property. | gate: committed"
+  },
+  {
+    "code": "P50285165",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş panelleri sayesinde sıcak su maliyeti sıfırdır"
+    ],
+    "reasoning": "The listing explicitly states that the property uses solar panels for hot water, which indicates an installed solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P10872186",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş Enerjisi Sistemi - Enerji tasarrufu sağlayan güneş enerjisi paneli"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş Enerjisi Sistemi' which translates to 'Solar Energy System', and the image shows flat dark glass panels in a tilted array, indicating a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P63548830",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerjisi sistemi' which translates to 'solar energy system'. The image shows flat dark glass panels in a tilted array on the roof, indicating the presence of solar panels. | gate: committed"
+  },
+  {
+    "code": "P42677066",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Merkezi ısıtma sistemi ve güneş enerjili sıcak su sistemi sayesinde dört mevsim"
+    ],
+    "reasoning": "The listing explicitly mentions a 'güneş enerjili sıcak su sistemi' (solar water heating system) that is installed and operational, providing hot water for the home. | gate: committed"
+  },
+  {
+    "code": "P07777605",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjili su ısıtma sistemi"
+    ],
+    "reasoning": "The listing mentions a 'Güneş enerjili su ısıtma sistemi' which translates to a solar water heating system. The image also shows a sloped collector, confirming the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P47164478",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjili su ısıtma sistemi"
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş enerjili su ısıtma sistemi', which translates to 'Solar water heating system'. The image also shows a sloped collector, confirming the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P32640338",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİ PANELLERİ İLE KENDİ ENERJİSİNİ ÜRETEBİLEN ALTYAPI"
+    ],
+    "reasoning": "The listing explicitly mentions 'GÜNEŞ ENERJİ PANELLERİ İLE KENDİ ENERJİSİNİ ÜRETEBİLEN ALTYAPI', which translates to 'PV panels generate their own energy'. The PV panels are also visible in the images. | gate: committed"
+  },
+  {
+    "code": "P70271268",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjisi su ısıtma sistemi mevcut"
+    ],
+    "reasoning": "The description explicitly states that there is a solar water heating system installed in the property, which is a renewable energy source. | gate: committed"
+  },
+  {
+    "code": "P37084548",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİSİ"
+    ],
+    "reasoning": "The listing mentions 'GÜNEŞ ENERJİSİ' which translates to 'solar energy'. Given the context and the image of a flat dark glass array on the roof, it can be inferred that a photovoltaic panel system is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P25116610",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "BÜYÜK BAŞ - 60 KÜÇÜK BAŞ - 500 HAYVAN KAPASİTELİDİR",
+      "12 PANEL - 8X100 A.AKÜLÜ GÜÇ KAYNAĞI - 5KW GÜNEŞ ELEKTRİK ENERJİSİ MEVCUTTUR"
+    ],
+    "reasoning": "The listing mentions a 5KW solar electricity energy system, which is clearly visible on the roof in Image 0. | gate: committed"
+  },
+  {
+    "code": "P02610410",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş paneli & akıllı enerji otomasyonu ile çevre dostu yaşam"
+    ],
+    "reasoning": "The description mentions 'Güneş paneli & akıllı enerji otomasyonu', indicating the presence of solar panels and smart energy automation. The image shows flat dark glass panels in a tilted array, which are characteristic of solar panels. | gate: committed"
+  },
+  {
+    "code": "P50273622",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi ile ısınan bu villa, çevre dostu ve ekonomik bir yaşam tarzı sunuyor. 🌞"
+    ],
+    "reasoning": "The description explicitly states that the villa is heated by solar energy, and the image shows flat dark glass panels in a tilted array, which are characteristic of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P32362857",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerji sistemi"
+    ],
+    "reasoning": "The description mentions 'güneş enerji sistemi' which translates to 'solar energy system'. The image shows flat dark glass panels in a tilted array on the roof, indicating the presence of a solar energy system. | gate: committed"
+  },
+  {
+    "code": "P62235784",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi sistemİ"
+    ],
+    "reasoning": "The listing mentions 'Güneş enerjisi sistemİ' which indicates the presence of a solar energy system. The image at index 0 shows flat dark glass panels in a tilted array, confirming the installation of a photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P48215473",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİ SİSTEMİ"
+    ],
+    "reasoning": "The description mentions 'GÜNEŞ ENERJİ SİSTEMİ' and the image shows flat dark glass panels in a tilted array, indicating the presence of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P70320556",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİSİ SİSTEMİ VAR"
+    ],
+    "reasoning": "The listing explicitly mentions 'GÜNEŞ ENERJİSİ SİSTEMİ VAR' which translates to 'PV generation system present'. The images confirm the presence of flat dark glass panels in a tilted array, indicating the installation of a PV system. | gate: committed"
+  },
+  {
+    "code": "P55121504",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "GÜNEŞ ENERJİSİ MEVCUT"
+    ],
+    "reasoning": "The listing explicitly states 'GÜNEŞ ENERJİSİ MEVCUT' which translates to 'PV panels are present'. The images confirm the presence of PV panels. | gate: committed"
+  },
+  {
+    "code": "P65761138",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Çatıda gün ısı (güneş enerjisi) sistemi"
+    ],
+    "reasoning": "The listing clearly states that there is a solar energy system on the roof, which is installed and operational. | gate: committed"
+  },
+  {
+    "code": "P70118538",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "güneş enerjisi ile su ısıtma"
+    ],
+    "reasoning": "The description explicitly mentions 'güneş enerjisi ile su ısıtma' which translates to 'solar energy for water heating'. The images show a sloped collector and a horizontal cylindrical water tank, confirming the presence of a solar thermal system. | gate: committed"
+  },
+  {
+    "code": "P05214886",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Güneş enerjisi ile ısınan bu ev, hem çevre dostu hem de ekonomik bir yaşam sunuyor"
+    ],
+    "reasoning": "The description clearly states that the villa is heated by solar energy, and the image shows flat dark glass panels in a tilted array, which are characteristic of solar photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P25828480",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "YOL,ELEKTRİK,SU,DOĞALGAZ VE GÜNEŞ ENERJİ SİSTEMİ KURULUDUR."
+    ],
+    "reasoning": "The description explicitly mentions the installation of a solar energy system, and the image shows flat dark glass panels in a tilted array, which are characteristic of photovoltaic panels. | gate: committed"
+  },
+  {
+    "code": "P72562803",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "14 kW güneş enerji sistemi, şebeke suyu"
+    ],
+    "reasoning": "The description mentions a 14 kW solar energy system, which is explicitly stated as installed and connected to the grid. The image shows PV panels on the roof, confirming the presence of a solar energy system. | gate: committed"
+  },
+  {
+    "code": "P42464538",
+    "class": "pv_generation",
+    "class_label": "Solar PV (electricity)",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Kapalı kiler ve Güneş paneli dahildir."
+    ],
+    "reasoning": "The description explicitly mentions 'Güneş paneli dahildir' (solar panels included) and the image shows flat dark glass panels on the roof, indicating an installed photovoltaic system. | gate: committed"
+  },
+  {
+    "code": "P20438074",
+    "class": "solar_thermal",
+    "class_label": "Solar water heating",
+    "confidence": 0.9,
+    "energy_class": null,
+    "text_evidence": [
+      "Solar güneş enerjisi sıcak su sistemi"
+    ],
+    "reasoning": "The description explicitly mentions a 'Solar güneş enerjisi sıcak su sistemi', which translates to a solar water heating system. The image shows a sloped collector, confirming its installation. | gate: committed"
+  }
+]

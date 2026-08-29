@@ -1,0 +1,16 @@
+.venv/
+data/raw/
+data/*.sqlite
+data/*.sqlite-*
+data/crawler-runs/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+data/catalog.sqlite
+data/geo/gem_gshm_v2026.1.gpkg
+data/geo/gshm_vector.zip
+.venv/lib/python3.12/site-packages/pyogrio.libs/libgdal-253d08a6.so.38.3.12.4
+.venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-017048f4.so
+.venv/lib/python3.12/site-packages/rasterio.libs/libgdal-95b3f1c5.so.38.3.12.1
+.venv/lib/python3.12/site-packages/playwright/driver/node
